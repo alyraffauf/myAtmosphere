@@ -32,6 +32,7 @@ jobs:
 
       - name: Setup Cachix
         uses: cachix/cachix-action@v15
+        continue-on-error: true
         with:
           name: nix-community
 
